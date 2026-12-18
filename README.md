@@ -48,12 +48,12 @@ diretriz_principal: "Se um humano precisa fazer a mesma coisa 3 vezes, um script
 <!--LAB:START-->
 ```text
 🧪 DIÁRIO DO LABORATÓRIO
-├── 🕒 última execução do robô: 17/12/2026 às 12:28 (Recife)
-├── 🐍 dias estudando Python: 169
+├── 🕒 última execução do robô: 18/12/2026 às 12:28 (Recife)
+├── 🐍 dias estudando Python: 170
 ├── 📦 projetos públicos: 1
 ├── 🔧 mexi recentemente em:
 │   └── organizador-downloads (Python) · 2026-10-22
-└── 💬 frase do dia: "Planilha manual é só um script que ainda não nasceu."
+└── 💬 frase do dia: "Primeiro faz funcionar, depois faz bonito, depois faz sozinho."
 ```
 <!--LAB:END-->
 
